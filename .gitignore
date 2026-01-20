@@ -60,7 +60,5 @@ coverage.xml
 # Project Specific
 data/images/
 data/GroundTruth.csv
-saved_models/
-results/
 api.log
 *.log
